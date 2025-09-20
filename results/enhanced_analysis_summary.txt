@@ -1,0 +1,31 @@
+============================================================
+ENHANCED FINGERPRINT ANALYSIS SUMMARY
+============================================================
+
+Number of tracks analyzed: 4
+Total fingerprint samples: 3696
+
+ENHANCED FINGERPRINT STABILITY ANALYSIS:
+----------------------------------------
+Average stability score: 0.989 ± 0.002
+Stability range: 0.986 - 0.992
+
+Track 0: 0.987 (High)
+Track 1: 0.992 (High)
+Track 2: 0.986 (High)
+Track 3: 0.991 (High)
+
+ENHANCED DISTANCE ANALYSIS:
+----------------------------------------
+Average within-track distance: 0.227
+Average cross-track distance: 0.263
+Separation ratio: 1.16x
+
+Fingerprint distinctiveness: FAIR
+
+OVERALL ASSESSMENT:
+----------------------------------------
+Fingerprint stability: STABLE - Enhanced fingerprints remain consistent over time
+Fingerprint distinctiveness: SOMEWHAT DISTINCT - Some separation between different mice
+
+============================================================
